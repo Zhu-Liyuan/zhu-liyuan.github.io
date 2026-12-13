@@ -44,11 +44,10 @@ The first command uses the Python standard library. It validates the JSON fields
 
 Check the homepage on a narrow and a wide screen. Test resource and author links against the supplied source, check teasers with reduced motion enabled and disabled, and open both project pages using their slashless paths. Open full-size figures and compare the video IDs and citations. Review `git status --short` and `git diff HEAD -- CNAME projects/GaussFusion/` before committing.
 
-## Separate www cutover
+## Production domain and legacy links
 
-The migration retains the repository’s existing `research.zhuliyuan.net` CNAME. At migration time, `www` points to Google Sites. The same files can serve either hostname.
+The Pages publishing branch is `main`. Its root `CNAME` is `zhuliyuan.net`. Content updates can be deployed without editing DNS.
 
-1. Record the current Pages custom domain and DNS values for `www`, the apex, and `research`. Arrange an HTTPS redirect for the research host that preserves the path and query string when forwarding to `www`. Existing GaussFusion paper links use that host.
-2. For the scheduled cutover, configure `www.zhuliyuan.net` as the repository’s Pages custom domain, then point the DNS CNAME for `www` to `zhu-liyuan.github.io`. Keep the apex redirect path-preserving, including `https://zhuliyuan.net/deflow`. Confirm the Pages certificate covers the new host and the redirect service has a valid certificate for the old host. [GitHub Pages custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
-3. From outside the repository, load `/`, `/livingscenes`, `/deflow`, and `/projects/GaussFusion/` over HTTPS. Follow an old research-host GaussFusion link and the apex DeFlow link to their final pages. Test the embeds from the public origin.
-4. Keep the Google Site available through verification. To roll back, restore the recorded Pages and DNS settings and retest the same public URLs.
+- The Squarespace DNS configuration for the apex uses GitHub Pages A records. The target for the `www` CNAME is `zhu-liyuan.github.io`. With both names configured, Pages can redirect the old `www` URLs to the same paths on the apex. [GitHub Pages custom domain instructions](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site)
+- Existing GaussFusion links use `research.zhuliyuan.net/projects/GaussFusion/`. Once the apex project URL works over HTTPS, configure Squarespace forwarding for the `research` subdomain to `https://zhuliyuan.net`, using HTTPS, a permanent redirect, and **Maintain paths**. Verify the original deep link. [Squarespace forwarding instructions](https://support.squarespace.com/hc/en-us/articles/215744668-Point-a-Squarespace-domain-to-another-site)
+- For a domain change, check `/`, `/livingscenes`, `/deflow`, and `/projects/GaussFusion/` over HTTPS on the apex. Follow legacy `www` project links and the research-host GaussFusion link through all redirects. Confirm that GitHub Pages has issued the certificate before enabling **Enforce HTTPS** in the repository’s Pages settings.
