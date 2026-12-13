@@ -334,12 +334,13 @@
       ],
       "summary": "Geometry-guided street-view NVS using video diffusion.",
       "teaser": {
-        "src": "assets/teasers/streetnvs.webp",
+        "src": "assets/teasers/streetnvs.gif",
         "alt": "A split view of sparse LiDAR conditioning and the StreetNVS rendering of the same elevated street view.",
         "sources": [
-          "https://streetnvs.github.io/website/assets/novel_view/scene003/bev/cond.mp4#t=2.6",
-          "https://streetnvs.github.io/website/assets/novel_view/scene003/bev/gen.mp4#t=2.6"
-        ]
+          "https://streetnvs.github.io/website/assets/novel_view/scene003/bev/cond.mp4#t=0.6,4.2",
+          "https://streetnvs.github.io/website/assets/novel_view/scene003/bev/gen.mp4#t=0.6,4.2"
+        ],
+        "poster": "assets/teasers/streetnvs.webp"
       }
     },
     {
@@ -443,11 +444,12 @@
       ],
       "summary": "Towards a foundational 3D registratration model.",
       "teaser": {
-        "src": "assets/teasers/register-any-point.webp",
+        "src": "assets/teasers/register-any-point.gif",
         "alt": "Multiple colored point clouds registered into a single indoor scene.",
         "sources": [
-          "https://register-any-point.github.io/images/RAP_qualitative_reel.mp4#t=16"
-        ]
+          "https://register-any-point.github.io/images/RAP_qualitative_reel.mp4#t=10.6,17.2"
+        ],
+        "poster": "assets/teasers/register-any-point.webp"
       }
     },
     {
@@ -491,11 +493,12 @@
       "localProject": "projects/GaussFusion/",
       "summary": "An efficient and generalizable 3D fixer using video generation.",
       "teaser": {
-        "src": "assets/teasers/gaussfusion.webp",
+        "src": "assets/teasers/gaussfusion.gif",
         "alt": "The same storefront before and after GaussFusion refines the 3D reconstruction.",
         "sources": [
-          "projects/GaussFusion/videos/teaser_video.mp4#t=0.4"
-        ]
+          "projects/GaussFusion/videos/teaser_video.mp4#t=0.25,3.85"
+        ],
+        "poster": "assets/teasers/gaussfusion.webp"
       }
     },
     {

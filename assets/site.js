@@ -46,7 +46,11 @@ function teaser(media) {
     return video;
   }
   const image = el('img', 'teaser');
-  Object.assign(image, {src: media.src, alt: media.alt, loading: 'lazy'});
+  Object.assign(image, {src: media.poster || media.src, alt: media.alt, loading: 'lazy'});
+  if (media.src.endsWith('.gif')) {
+    image.dataset.animation = media.src;
+    image.dataset.poster = media.poster;
+  }
   return image;
 }
 
@@ -78,17 +82,21 @@ function record(id, group) {
   return section;
 }
 
-function motion(button, videos) {
-  if (!videos.length) return;
-  button.hidden = false;
+function motion(animations) {
+  if (!animations.length) return;
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  let enabled = !preference.matches;
   const visible = new Set();
   function update() {
-    button.textContent = enabled ? 'Pause animations' : 'Play animations';
-    for (const video of videos) {
-      if (enabled && !document.hidden && visible.has(video)) video.play().catch(() => {});
-      else video.pause();
+    for (const media of animations) {
+      const playing = !preference.matches && !document.hidden && visible.has(media);
+      if (media instanceof HTMLImageElement) {
+        const src = playing ? media.dataset.animation : media.dataset.poster;
+        if (media.getAttribute('src') !== src) media.src = src;
+      } else if (playing) {
+        media.play().catch(() => {});
+      } else {
+        media.pause();
+      }
     }
   }
   const observer = new IntersectionObserver(entries => {
@@ -98,9 +106,8 @@ function motion(button, videos) {
     }
     update();
   });
-  for (const video of videos) observer.observe(video);
-  button.addEventListener('click', () => { enabled = !enabled; update(); });
-  preference.addEventListener('change', () => { enabled = !preference.matches; update(); });
+  for (const media of animations) observer.observe(media);
+  preference.addEventListener('change', update);
   document.addEventListener('visibilitychange', update);
   update();
 }
@@ -109,12 +116,9 @@ async function showPortfolio() {
   const response = await fetch('data/site.json');
   if (!response.ok) throw new Error('Portfolio data could not be loaded.');
   const data = await response.json();
-  const button = el('button', 'motion');
-  button.type = 'button';
-  button.hidden = true;
   const sectionHead = el('div', 'section-head',
     heading('h2', data.research.heading, data.research.legacyAnchor),
-    el('div', 'research-tools', el('span', '', data.research.note), button)
+    el('p', 'research-note', data.research.note)
   );
   const publications = el('section', 'research', sectionHead,
     ...data.publications.map(paper => publication(paper, data.profile.name)));
@@ -123,7 +127,7 @@ async function showPortfolio() {
   portfolio.replaceChildren(profile(data.profile), publications,
     ...['awards', 'talks', 'experience', 'service'].map(id => record(id, data[id])));
   document.getElementById('footer-text').textContent = data.footer;
-  motion(button, [...publications.querySelectorAll('video')]);
+  motion(publications.querySelectorAll('video, img[data-animation]'));
   document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 

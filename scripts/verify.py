@@ -142,6 +142,13 @@ def verify_media(src):
             pos += size
         check(b"moov" in boxes and b"mdat" in boxes and boxes.index(b"moov") < boxes.index(b"mdat"),
               f"{src}: expected faststart")
+    elif path.suffix == ".gif":
+        check(stream["codec_name"] == "gif" and int(stream.get("nb_frames", 0)) > 1,
+              f"{src}: expected an animated GIF")
+        data = path.read_bytes()
+        loop_forever = b"\x03\x01\x00\x00\x00"
+        check(any(tag + loop_forever in data for tag in (b"NETSCAPE2.0", b"ANIMEXTS1.0")),
+              f"{src}: expected a continuously looping GIF")
     else:
         check(stream["codec_name"] == "webp", f"{src}: expected WebP")
 
@@ -177,13 +184,15 @@ def portfolio(data, home, media):
             rich(paper["venue"])
         teaser = paper["teaser"]
         src = teaser["src"]
-        check(src in (f"assets/teasers/{slug}.mp4", f"assets/teasers/{slug}.webp") and words(teaser["alt"]),
+        base = f"assets/teasers/{slug}"
+        check(src in (base + ".mp4", base + ".gif", base + ".webp") and words(teaser["alt"]),
               f"{slug}: invalid teaser path or description")
         sources = [src]
-        if src.endswith(".mp4"):
-            check(teaser.get("poster") == f"assets/teasers/{slug}-poster.webp", f"{slug}: invalid poster")
+        if src.endswith((".mp4", ".gif")):
+            poster = base + (".webp" if src.endswith(".gif") else "-poster.webp")
+            check(teaser.get("poster") == poster, f"{slug}: invalid poster")
             path = ROOT / src
-            check(path.is_file() and path.stat().st_size < 2_000_000, f"{slug}: missing or oversized video")
+            check(path.is_file() and path.stat().st_size < 2_000_000, f"{slug}: missing or oversized animation")
             if teaser.get("poster"):
                 sources.append(teaser["poster"])
         if media:
@@ -215,7 +224,7 @@ def routes():
 
 def main():
     args = argparse.ArgumentParser(description=__doc__)
-    args.add_argument("--media", action="store_true", help="check 16:9 media, H.264, pixel format, and faststart with ffprobe")
+    args.add_argument("--media", action="store_true", help="check 16:9 media, animation codecs, GIF loops, and MP4 faststart")
     opts = args.parse_args()
     if opts.media and not shutil.which("ffprobe"):
         sys.exit("--media requires ffprobe (part of FFmpeg)")

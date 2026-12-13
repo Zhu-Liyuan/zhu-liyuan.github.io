@@ -18,8 +18,9 @@ Use the full-resolution original. For a Google Sites image with a trailing width
 
 - Keep the portrait at `assets/avatar.jpg` and update its intrinsic dimensions in the data if the image changes.
 - Store static teasers as `assets/teasers/<slug>.webp`, centered on a 16:9 canvas. Pad diagrams to preserve their labels. Give each entry descriptive alt text. For a replacement snapshot or video poster, record its original media in the teaser’s optional `sources` array. Include the timestamp for video frames (for example, `#t=3.1`).
-- For animated teasers use `<slug>.mp4` and a matching `<slug>-poster.webp`. Keep the full sequence, a 16:9 frame, no audio, H.264, `yuv420p`, faststart, and a file size below 2,000,000 bytes. The renderer loops visible videos, supports a pause button, and respects reduced-motion preferences.
-- Use this FFmpeg command as a starting point. Adjust quality or dimensions to meet the limit, and choose a representative still for the poster.
+- For MP4 teasers use `<slug>.mp4` and a matching `<slug>-poster.webp`. Keep the full sequence, a 16:9 frame, no audio, H.264, `yuv420p`, faststart, and a file size below 2,000,000 bytes. The renderer loops visible videos when the visitor’s motion preference allows it.
+- For GIF teasers, store the looping clip at `<slug>.gif` and set `poster` to its static `<slug>.webp`. Keep the clip 16:9 and below 2,000,000 bytes. The page loads the GIF when the thumbnail is visible and motion is enabled. Reduced motion uses the still. Record the source clip’s start and end times in `sources`.
+- Use this FFmpeg command as a starting point for MP4s. Adjust quality or dimensions to meet the limit, and choose a representative still for the poster.
 
 ```sh
 ffmpeg -ignore_loop 1 -i input.gif -an \
@@ -41,7 +42,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 The first command uses the Python standard library. It validates the JSON fields, references, case-sensitive file paths, local fragments, and directory URLs through a temporary HTTP server. The second also uses FFprobe to inspect teaser dimensions, codec, audio streams, and MP4 faststart. The third serves a preview at `http://127.0.0.1:8000/`.
 
-Check the homepage on a narrow and a wide screen. Test resource and author links against the supplied source, pause and resume a teaser, and open both project pages using their slashless paths. Open full-size figures and compare the video IDs and citations. Review `git status --short` and `git diff HEAD -- CNAME projects/GaussFusion/` before committing.
+Check the homepage on a narrow and a wide screen. Test resource and author links against the supplied source, check teasers with reduced motion enabled and disabled, and open both project pages using their slashless paths. Open full-size figures and compare the video IDs and citations. Review `git status --short` and `git diff HEAD -- CNAME projects/GaussFusion/` before committing.
 
 ## Separate www cutover
 
