@@ -1,0 +1,879 @@
+{
+  "profile": {
+    "name": "Liyuan Zhu",
+    "legacyAnchor": "h.wxgctqi6bbf6",
+    "avatar": {
+      "src": "assets/avatar.jpg",
+      "alt": "Liyuan Zhu",
+      "width": 1350,
+      "height": 1509
+    },
+    "bio": [
+      [
+        "I am a 4th-year PhD student at ",
+        {
+          "text": "Stanford",
+          "href": "https://sustainability.stanford.edu/"
+        },
+        " University, advised by ",
+        {
+          "text": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        },
+        " and ",
+        {
+          "text": "Gordon Wetzstein",
+          "href": "https://stanford.edu/~gordonwz/"
+        },
+        ". I am also a research scientist intern at ",
+        {
+          "text": "NVIDIA Research",
+          "href": "https://www.nvidia.com/en-us/research/"
+        },
+        ". I obtained my master's at ETH Zurich and my bachelor's at Wuhan University."
+      ],
+      [
+        "I am interested in video diffusion and generative modeling."
+      ]
+    ],
+    "office": "Office: Y2E2, 473 Via Ortega, Stanford, 94305 CA",
+    "links": [
+      {
+        "text": "Email",
+        "href": "mailto:liyzhu@stanford.edu"
+      },
+      {
+        "text": "Scholar",
+        "href": "https://scholar.google.com/citations?user=YQR0iBwAAAAJ&hl=en"
+      },
+      {
+        "text": "Github",
+        "href": "https://github.com/Zhu-Liyuan"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "http://www.linkedin.com/in/liyuan-zhu-7a6364194"
+      },
+      {
+        "text": "Twitter",
+        "href": "https://twitter.com/liyuan_zz"
+      }
+    ]
+  },
+  "research": {
+    "heading": "Publications/Preprints",
+    "legacyAnchor": "h.tl40lxien3kl",
+    "note": "* denotes equal contribution"
+  },
+  "publications": [
+    {
+      "slug": "codecmem",
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Chao Liu",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Liu,+C"
+        },
+        {
+          "name": "Julius Berner",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Berner,+J"
+        },
+        {
+          "name": "Tao Sun",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Sun,+T"
+        },
+        {
+          "name": "Ying Shen",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Shen,+Y"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Huang,+S"
+        },
+        {
+          "name": "Tianye Li",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Li,+T"
+        },
+        {
+          "name": "Amrita Mazumdar",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Mazumdar,+A"
+        },
+        {
+          "name": "Rafał Karp",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Karp,+R"
+        },
+        {
+          "name": "Enting Liu",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Liu,+E"
+        },
+        {
+          "name": "Haithem Turki",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Turki,+H"
+        },
+        {
+          "name": "Gordon Wetzstein",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Wetzstein,+G"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Armeni,+I"
+        },
+        {
+          "name": "Shalini De Mello",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=De+Mello,+S"
+        },
+        {
+          "name": "Alex Trevithick",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Trevithick,+A"
+        }
+      ],
+      "venue": [
+        "In arxiv, 2026"
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://research.nvidia.com/labs/amri/projects/codecmem/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/abs/2612.04174"
+        }
+      ],
+      "summary": "Long-context memory for long-context video and world models.",
+      "teaser": {
+        "src": "assets/teasers/codecmem.mp4",
+        "alt": "Examples of visual memory in generated video worlds",
+        "poster": "assets/teasers/codecmem-poster.webp"
+      }
+    },
+    {
+      "slug": "world-from-motion",
+      "title": "World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Videos",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://shengyuh.github.io/"
+        },
+        {
+          "name": "Amrita Mazumdar",
+          "href": "https://amritamaz.net/"
+        },
+        {
+          "name": "Tianye Li",
+          "href": "https://tianyeli.github.io/"
+        },
+        {
+          "name": "Zan Gojcic",
+          "href": "https://zgojcic.github.io/"
+        },
+        {
+          "name": "Gordon Wezstein",
+          "href": "https://stanford.edu/~gordonwz/"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        },
+        {
+          "name": "Shalini De Mello",
+          "href": "https://research.nvidia.com/person/shalini-de-mello"
+        },
+        {
+          "name": "Alex Trevithick",
+          "href": "https://alextrevithick.com/"
+        }
+      ],
+      "venue": [
+        "In NeurIPS, 2026"
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://research.nvidia.com/labs/amri/projects/world-from-motion/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/abs/2607.01202"
+        },
+        {
+          "text": "Code",
+          "href": "https://github.com/GradientSpaces/World-from-Motion"
+        }
+      ],
+      "summary": "A generative 4D reconstruction method using video diffusion and dynamic 3DGS.",
+      "teaser": {
+        "src": "assets/teasers/world-from-motion.mp4",
+        "alt": "Dynamic scene reconstructed from a monocular video",
+        "poster": "assets/teasers/world-from-motion-poster.webp"
+      }
+    },
+    {
+      "slug": "a-mesh-to-remember",
+      "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+      "authors": [
+        {
+          "name": "Joonghyuk Shin",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Shin,+J"
+        },
+        {
+          "name": "Alex Trevithick",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Trevithick,+A"
+        },
+        {
+          "name": "Katarína Tóthová",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=T%C3%B3thov%C3%A1,+K"
+        },
+        {
+          "name": "Liyuan Zhu",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Zhu,+L"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Huang,+S"
+        },
+        {
+          "name": "Jaesik Park",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Park,+J"
+        },
+        {
+          "name": "Shalini De Mello",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=De+Mello,+S"
+        },
+        {
+          "name": "Laura Leal-Taixé",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Leal-Taix%C3%A9,+L"
+        },
+        {
+          "name": "Riccardo de Lutio",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=de+Lutio,+R"
+        },
+        {
+          "name": "Haithem Turki",
+          "href": "https://arxiv.org/search/cs?searchtype=author&query=Turki,+H"
+        }
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://research.nvidia.com/labs/sil/projects/m2r/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/abs/2611.32445"
+        }
+      ],
+      "summary": "A real-time video renderer that storea real-time video renderer for multi-agent worlds.",
+      "teaser": {
+        "src": "assets/teasers/a-mesh-to-remember.mp4",
+        "alt": "Multiple views of an interactive video world",
+        "poster": "assets/teasers/a-mesh-to-remember-poster.webp"
+      }
+    },
+    {
+      "slug": "streetnvs",
+      "title": "StreetNVS: Effective Multi-sensor Conditioning for Street-view Novel-view Synthesis",
+      "authors": [
+        {
+          "name": "Zhengfei Kuang",
+          "href": "https://zhengfeikuang.com/"
+        },
+        {
+          "name": "Adam Sun"
+        },
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Tong Wu",
+          "href": "https://wutong16.github.io/"
+        },
+        {
+          "name": "Shengqu Cai",
+          "href": "https://primecai.github.io/"
+        },
+        {
+          "name": "Jonathan Tremblay",
+          "href": "https://research.nvidia.com/person/jonathan-tremblay"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        },
+        {
+          "name": "Ehsan Adeli",
+          "href": "https://stanford.edu/~eadeli/"
+        },
+        {
+          "name": "Lior Yariv",
+          "href": "https://lioryariv.github.io/"
+        },
+        {
+          "name": "Gordon Wetzstein",
+          "href": "https://stanford.edu/~gordonwz/"
+        }
+      ],
+      "venue": [
+        "In NeurIPS, 2026"
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://streetnvs.github.io/website/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/pdf/2606.01590"
+        }
+      ],
+      "summary": "Geometry-guided street-view NVS using video diffusion.",
+      "teaser": {
+        "src": "assets/teasers/streetnvs.webp",
+        "alt": "LiDAR point cloud and reference images used for street-view synthesis"
+      }
+    },
+    {
+      "slug": "famos",
+      "title": "FAMOS: Feed-Forward 3D Articulation Modeling from Sparse Observations",
+      "authors": [
+        {
+          "name": "Kevin Qu"
+        },
+        {
+          "name": "Tao Sun"
+        },
+        {
+          "name": "Massimiliano Viola"
+        },
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Zhizhuo Zhou"
+        },
+        {
+          "name": "Sayan Deb Sarkar"
+        },
+        {
+          "name": "Konrad Schindler"
+        },
+        {
+          "name": "Iro Armeni"
+        }
+      ],
+      "venue": [
+        "In WACV, 2027"
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://kevinqu7.github.io/famos/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/abs/2609.20817"
+        }
+      ],
+      "teaser": {
+        "src": "assets/teasers/famos.webp",
+        "alt": "Articulated object reconstruction from sparse observations"
+      }
+    },
+    {
+      "slug": "register-any-point",
+      "title": "Register Any Point: Scaling 3D Point Cloud Registration by Flow Matching",
+      "authors": [
+        {
+          "name": "Yue Pan",
+          "href": "https://www.ipb.uni-bonn.de/people/yue-pan/index.html"
+        },
+        {
+          "name": "Tao Sun",
+          "href": "https://taosun.io/"
+        },
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Lucas Nunes",
+          "href": "https://www.ipb.uni-bonn.de/people/lucas-nunes/index.html"
+        },
+        {
+          "name": "Iro Armeni"
+        },
+        {
+          "name": "Jens Behley",
+          "href": "https://www.ipb.uni-bonn.de/people/jens-behley/index.html"
+        },
+        {
+          "name": "Cyrill Stachniss",
+          "href": "https://www.ipb.uni-bonn.de/people/cyrill-stachniss/index.html"
+        }
+      ],
+      "venue": [
+        "In ECCV, 2026 (Oral, Best Paper Candidate)"
+      ],
+      "links": [
+        {
+          "text": "Code",
+          "href": "https://github.com/PRBonn/RAP"
+        },
+        {
+          "text": "Project",
+          "href": "https://register-any-point.github.io/"
+        },
+        {
+          "text": "Preprint",
+          "href": "https://arxiv.org/pdf/2512.01850"
+        }
+      ],
+      "summary": "Towards a foundational 3D registratration model.",
+      "teaser": {
+        "src": "assets/teasers/register-any-point.webp",
+        "alt": "Point cloud alignment with flow matching"
+      }
+    },
+    {
+      "slug": "gaussfusion",
+      "title": "GaussFusion: Improving 3D Reconstruction in the wild with a Geometry-informed Video Generator",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Manjunath Narayana"
+        },
+        {
+          "name": "Michal Stary"
+        },
+        {
+          "name": "Will Hutchcroft"
+        },
+        {
+          "name": "Gordon Wezstein",
+          "href": "https://stanford.edu/~gordonwz/"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        }
+      ],
+      "venue": [
+        "In CVPR, 2026"
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://research.zhuliyuan.net/projects/GaussFusion/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/abs/2603.25053"
+        }
+      ],
+      "localProject": "projects/GaussFusion/",
+      "summary": "An efficient and generalizable 3D fixer using video generation.",
+      "teaser": {
+        "src": "assets/teasers/gaussfusion.webp",
+        "alt": "Input and optimized 3D scene renders"
+      }
+    },
+    {
+      "slug": "wildpose",
+      "title": "WildPose: A Unified Framework for Robust Pose Estimation in the Wild",
+      "authors": [
+        {
+          "name": "Jianhao Zheng",
+          "href": "https://jianhao-zheng.github.io/"
+        },
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Zihan Zhu",
+          "href": "https://zzh2000.github.io/"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        }
+      ],
+      "venue": [
+        "In CVPR, 2026"
+      ],
+      "links": [
+        {
+          "text": "Project",
+          "href": "https://wildpose.github.io/"
+        },
+        {
+          "text": "Paper",
+          "href": "https://arxiv.org/pdf/2605.12774"
+        },
+        {
+          "text": "Code",
+          "href": "https://github.com/GradientSpaces/WildPose"
+        }
+      ],
+      "summary": "A robust camera pose estimator for dynamic scenes.",
+      "teaser": {
+        "src": "assets/teasers/wildpose.webp",
+        "alt": "Camera pose estimation in dynamic scenes"
+      }
+    },
+    {
+      "slug": "restyle3d",
+      "title": "ReStyle3D: Scene-level Appearance Transfer with Semantic Correspondences",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Shengqu Cai*",
+          "href": "https://primecai.github.io/"
+        },
+        {
+          "name": "Shengyu Huang*",
+          "href": "https://shengyuh.github.io/"
+        },
+        {
+          "name": "Gordon Wezstein",
+          "href": "https://stanford.edu/~gordonwz/"
+        },
+        {
+          "name": "Naji Khosravan"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        }
+      ],
+      "venue": [
+        "In SIGGRAPH, 2025"
+      ],
+      "links": [
+        {
+          "text": "Code",
+          "href": "https://github.com/GradientSpaces/ReStyle3D"
+        },
+        {
+          "text": "Project",
+          "href": "https://restyle3d.github.io"
+        },
+        {
+          "text": "Preprint",
+          "href": "https://arxiv.org/abs/2502.10377"
+        }
+      ],
+      "summary": "Compositional 3D scene stylization with diffusion models.",
+      "teaser": {
+        "src": "assets/teasers/restyle3d.webp",
+        "alt": "Stylized 3D reconstruction of an indoor scene"
+      }
+    },
+    {
+      "slug": "rectified-point-flow",
+      "title": "Rectified Point Flow: Generic Point Cloud Pose Estimation",
+      "authors": [
+        {
+          "name": "Tao Sun*",
+          "href": "https://taosun.io/"
+        },
+        {
+          "name": "Liyuan Zhu*"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://shengyuh.github.io/"
+        },
+        {
+          "name": "Shuran Song",
+          "href": "https://shurans.github.io/"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        }
+      ],
+      "authorNote": "(* equal contribution)",
+      "venue": [
+        "In NeurIPS, 2025 (Spotlight)"
+      ],
+      "links": [
+        {
+          "text": "Code",
+          "href": "https://github.com/GradientSpaces/rectified-point-flow"
+        },
+        {
+          "text": "Project",
+          "href": "https://rectified-pointflow.github.io/"
+        },
+        {
+          "text": "Preprint",
+          "href": "https://arxiv.org/abs/2506.05282"
+        }
+      ],
+      "summary": "A generative formulation for point cloud pose estimation.",
+      "teaser": {
+        "src": "assets/teasers/rectified-point-flow.mp4",
+        "alt": "Pose generation from unordered point clouds",
+        "poster": "assets/teasers/rectified-point-flow-poster.webp"
+      }
+    },
+    {
+      "slug": "loopsplat",
+      "title": "LoopSplat: Loop Closure by Registering 3D Gaussian Splats",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Yue Li",
+          "href": "https://unique1i.github.io/"
+        },
+        {
+          "name": "Erik Sandström",
+          "href": "https://scholar.google.com/citations?user=phiETm4AAAAJ&hl=en/"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://shengyuh.github.io/"
+        },
+        {
+          "name": "Konrad Schindler",
+          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        }
+      ],
+      "venue": [
+        "In International Conference on 3D Vision (3DV), 2025 (Oral)"
+      ],
+      "links": [
+        {
+          "text": "Code",
+          "href": "https://github.com/GradientSpaces/LoopSplat"
+        },
+        {
+          "text": "Project",
+          "href": "https://loopsplat.github.io"
+        },
+        {
+          "text": "Preprint",
+          "href": "http://arxiv.org/abs/2408.10154"
+        }
+      ],
+      "summary": "State-of-the-art loop closure solution for RGB-D SLAM systems.",
+      "teaser": {
+        "src": "assets/teasers/loopsplat.mp4",
+        "alt": "RGB-D scene reconstruction with loop closure",
+        "poster": "assets/teasers/loopsplat-poster.webp"
+      }
+    },
+    {
+      "slug": "livingscenes",
+      "title": "Living Scenes: Multi-object Relocalization and Reconstruction in Changing 3D Environments",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://shengyuh.github.io/"
+        },
+        {
+          "name": "Konrad Schindler",
+          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+        },
+        {
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
+        }
+      ],
+      "venue": [
+        "In CVPR, 2024 (Highlight)"
+      ],
+      "links": [
+        {
+          "text": "Code",
+          "href": "https://github.com/GradientSpaces/LivingScenes"
+        },
+        {
+          "text": "Project",
+          "href": "https://www.zhuliyuan.net/livingscenes"
+        },
+        {
+          "text": "Paper",
+          "href": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhu_Living_Scenes_Multi-object_Relocalization_and_Reconstruction_in_Changing_3D_Environments_CVPR_2024_paper.pdf"
+        }
+      ],
+      "localProject": "livingscenes/",
+      "summary": "Understanding multi-object rigid motion over time. (Multi-body registration).",
+      "teaser": {
+        "src": "assets/teasers/livingscenes.webp",
+        "alt": "Matching and reconstructing objects across indoor scans"
+      }
+    },
+    {
+      "slug": "deflow",
+      "title": "DeFlow: Self-supervised 3D Motion Estimation of Debris Flow",
+      "authors": [
+        {
+          "name": "Liyuan Zhu"
+        },
+        {
+          "name": "Yuru Jia",
+          "href": "https://github.com/yurujaja"
+        },
+        {
+          "name": "Shengyu Huang",
+          "href": "https://shengyuh.github.io/"
+        },
+        {
+          "name": "Nicholas Meyer",
+          "href": "https://gseg.igp.ethz.ch/people/scientific-assistance/nicholas-meyer.html"
+        },
+        {
+          "name": "Andreas Wieser",
+          "href": "https://gseg.igp.ethz.ch/people/group-head/prof-dr--andreas-wieser.html"
+        },
+        {
+          "name": "Konrad Schindler",
+          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+        },
+        {
+          "name": "Jordan Aaron",
+          "href": "https://erdw.ethz.ch/en/people/profile.jordan-aaron.html"
+        }
+      ],
+      "venue": [
+        "In CVPR Workshop, 2023 (",
+        {
+          "text": "Best paper award",
+          "href": "https://prs.igp.ethz.ch/publications-and-awards/awards.html"
+        },
+        ")"
+      ],
+      "links": [
+        {
+          "text": "Code",
+          "href": "https://github.com/prs-eth/DeFlow"
+        },
+        {
+          "text": "Project",
+          "href": "https://zhuliyuan.net/deflow"
+        },
+        {
+          "text": "Paper",
+          "href": "https://openaccess.thecvf.com/content/CVPR2023W/PCV/papers/Zhu_DeFlow_Self-Supervised_3D_Motion_Estimation_of_Debris_Flow_CVPRW_2023_paper.pdf"
+        }
+      ],
+      "localProject": "deflow/",
+      "summary": "A self-supervised method to estimate 3D motion at pixel level.",
+      "teaser": {
+        "src": "assets/teasers/deflow.webp",
+        "alt": "Debris flow image, optical flow, and reconstruction"
+      }
+    }
+  ],
+  "awards": {
+    "heading": "Honors & Awards",
+    "items": [
+      [
+        "Best paper candidate (top 0.1%), ECCV 2026."
+      ],
+      [
+        "Outstanding Reviewer (top 5%), CVPR 2026."
+      ],
+      [
+        "NVIDIA Academic Grant Program Award on Video World Models, 2026."
+      ],
+      [
+        "Outstanding Reviewer (top 5%), CVPR 2025."
+      ],
+      [
+        "SPIRE Stanford Student Impact Fund Grant - Interior Design Using GenAI Models. 2025."
+      ],
+      [
+        "Culmann Prize (Best Master's Thesis), D-BAUG, ETH Zurich, Nov. 2023."
+      ],
+      [
+        "Best paper award, CVPR Workshop in Photogrammetric Computer Vision, 2023."
+      ]
+    ],
+    "legacyAnchor": "h.x02lktwnkrvt"
+  },
+  "talks": {
+    "heading": "Talks",
+    "items": [
+      [
+        "[ReStyle3D] SIGGRAPH 2025 oral presentation, in Vancouver, Aug. 12, 2025."
+      ],
+      [
+        "[ReStyle3D] Invited talk at NVIDIA Graphics Forum, July 8, 2025."
+      ],
+      [
+        "[LoopSplat] Oral presentation at 3DV 2025 in Singapore, Mar. 27, 2025,."
+      ],
+      [
+        "[LoopSplat] Invited talk at AnySyn3D (",
+        {
+          "text": "https://anysyn3d.github.io/",
+          "href": "https://anysyn3d.github.io/"
+        },
+        ") on Sep 19, 2024."
+      ]
+    ],
+    "legacyAnchor": "h.tfqo2dqqg2s3"
+  },
+  "experience": {
+    "heading": "Experiences",
+    "items": [
+      [
+        "Head TA, \"",
+        {
+          "text": "Computer Vision for the Built Environment",
+          "href": "https://gradientspaces.stanford.edu/computer-vision-built-environment"
+        },
+        "\" CEE 247C, Stanford University, Winter Quarter, 2024 & 2025."
+      ],
+      [
+        "Teaching Assistant, \"Multivariate Statistics and Machine Learning,\" Spring semester, ETH Zurich, 2023 fall."
+      ],
+      [
+        "Research Assistant, ",
+        {
+          "text": "Photogrammetry and Remote Sensing",
+          "href": "https://prs.igp.ethz.ch/"
+        },
+        ", ",
+        {
+          "text": "Konrad Schindler",
+          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+        },
+        ", ETH Zurich, Feb. 2022 - Jun. 2023."
+      ],
+      [
+        "Research Assistant, Hong Kong University of Science and Technology, Jun. 2020 - Sep. 2020"
+      ]
+    ],
+    "legacyAnchor": "h.hn6sxr4c3rx2"
+  },
+  "service": {
+    "heading": "Academic Services",
+    "items": [
+      [
+        "Reviewer: ICCV '23&25, CVPR '24&25&26, ECCV '24, NeurIPS '25, SIGGRAPH Asia '26, IEEE Transcation on Graphics."
+      ]
+    ]
+  },
+  "footer": "Do quality research."
+}

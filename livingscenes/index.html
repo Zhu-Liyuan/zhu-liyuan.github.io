@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Living Scenes: Multi-object Relocalization and Reconstruction in Changing 3D Environments | Liyuan Zhu</title>
+  <meta name="description" content="Living Scenes: Multi-object Relocalization and Reconstruction in Changing 3D Environments. CVPR 2024 highlight.">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead"><div class="wrap topbar">
+    <a class="wordmark" href="../" aria-label="Liyuan Zhu, home">Liyuan Zhu</a>
+    <nav aria-label="Project sections"><a href="#abstract">Abstract</a><a href="#method">Method</a><a href="#results">Results</a><a href="#citation">Citation</a></nav>
+  </div></header>
+  <main class="wrap project" id="main">
+    <header class="project-head">
+      <p class="venue">CVPR 2024 highlight</p>
+      <h1>Living Scenes: Multi-object Relocalization and Reconstruction in Changing 3D Environments</h1>
+      <p class="byline"><a href="http://zhuliyuan.net">Liyuan Zhu</a>*, <a href="https://shengyuh.github.io/">Shengyu Huang</a>+, <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&amp;hl=en">Konrad Schindler</a>+, <a href="https://ir0.github.io/">Iro Armeni</a>*</p>
+      <p class="affiliation">*Stanford University, +ETH Zurich</p>
+      <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Zhu_Living_Scenes_Multi-object_Relocalization_and_Reconstruction_in_Changing_3D_Environments_CVPR_2024_paper.pdf">Paper</a>
+<a href="https://arxiv.org/abs/2312.09138">Arxiv</a>
+<a href="https://github.com/GradientSpaces/LivingScenes">Code</a>
+<a href="https://www.youtube.com/watch?v=U4tCXFGDhWk">Video</a></div>
+    </header>
+<section class="project-section" id="abstract">
+<h2>Abstract</h2>
+<p>Research into dynamic 3D scene understanding has primarily focused on short-term change tracking from dense observations, while little attention has been paid to long-term changes with sparse observations. We address this gap with MORE, a novel approach for multi-object relocalization and reconstruction in evolving environments. We view these environments as &quot;living scenes&quot; and consider the problem of transforming scans taken at different points in time into a 3D reconstruction of the object instances, whose accuracy and completeness increase over time.</p>
+<p>At the core of our method lies an SE(3)-equivariant representation in a single encoder-decoder network, trained on synthetic data. This representation enables us to seamlessly tackle instance matching, registration, and reconstruction. We also introduce a joint optimization algorithm that facilitates the accumulation of point clouds originating from the same instance across multiple scans taken at different points in time. We validate our method on synthetic and real-world data and demonstrate state-of-the-art performance in both end-to-end performance and individual subtasks</p>
+<div class="embed">
+  <iframe src="https://www.youtube.com/embed/U4tCXFGDhWk" data-original-src="https://www.youtube.com/embed/U4tCXFGDhWk?embed_config=%7B%22enc%22:%22AXH1ezn4pPB0Rg4d4tzP7PCPp3EjvEtZkxIH4sRjc7Su4977TupuFgL4HlSO-OxhBGA3PB_-_pZ2cR2v7_6cNMMd3RC8F7uN8D3_2Jw31oav1MVeoNswwSXmUPF7idqdtqPcN1Ezb68n_wGKj1i-FBr7Il6MVlVGYZIMWVj5Djpu3LBs%22%7D&amp;enablejsapi=1&amp;errorlinks=1&amp;fs=0&amp;origin=https://www.zhuliyuan.net&amp;vl=1" title="YouTube Video, living scenes" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <p><a href="https://www.youtube.com/watch?v=U4tCXFGDhWk">Watch on YouTube</a></p>
+</div>
+</section>
+<section class="project-section" id="scans">
+<h2>Examples of living scenes: long-term changing 3D environments</h2>
+<div class="pair">
+<figure class=""><a href="assets/scene-1-reference.png"><img src="assets/scene-1-reference.png" alt="Reference Scan of living scene 1" width="789" height="489" loading="lazy"></a><figcaption>Reference Scan</figcaption></figure>
+<figure class=""><a href="assets/scene-1-rescan.png"><img src="assets/scene-1-rescan.png" alt="Rescan of living scene 1" width="789" height="489" loading="lazy"></a><figcaption>Rescan</figcaption></figure>
+<figure class=""><a href="assets/scene-2-reference.png"><img src="assets/scene-2-reference.png" alt="Reference Scan of living scene 2" width="789" height="489" loading="lazy"></a><figcaption>Reference Scan</figcaption></figure>
+<figure class=""><a href="assets/scene-2-rescan.png"><img src="assets/scene-2-rescan.png" alt="Rescan of living scene 2" width="789" height="489" loading="lazy"></a><figcaption>Rescan</figcaption></figure>
+</div>
+</section>
+<section class="project-section" id="method">
+<h2>Method Overview</h2>
+<figure class=""><a href="assets/method-overview.png"><img src="assets/method-overview.png" alt="Matching, registering and accumulating object scans across time" width="2048" height="748" loading="lazy"></a><figcaption>Living Scenes. A living scene is a 3D environment with multiple moving objects that evolve over time. (a) Two temporal observations (scans) represent the scene at times (t1, t2) and capture the objects having moved around. To understand the change in the scene, given instance segmentation, we (b) match object point clouds from t1 and t2 that belong to the same instance, (c) register and reconstruct the matches through our joint optimization, (d) accumulate all point clouds per instance from the multiple temporal scans, improving the registration and reconstruction quality over time. We illustrate on two scans for simplicity.</figcaption></figure>
+</section>
+<section class="project-section" id="results">
+<h2>Qualitative Results</h2>
+<h3>Multi-object Relocalization</h3>
+<figure class=""><a href="assets/relocalization.png"><img src="assets/relocalization.png" alt="Object relocalization across pairs of indoor scans" width="2048" height="647" loading="lazy"></a></figure>
+<h3>Multi-object Reconstruction</h3>
+<figure class=""><a href="assets/reconstruction.png"><img src="assets/reconstruction.png" alt="Reconstructions of changing indoor objects" width="2048" height="618" loading="lazy"></a></figure>
+</section>
+<section class="project-section" id="citation">
+<h2>Citation</h2>
+<p>Please cite our paper if you find our method helpful</p>
+<pre tabindex="0"><code>@inproceedings{zhu2023living,
+author = {Liyuan Zhu and Shengyu Huang and Konrad Schindler, Iro Armeni},
+title = {Living Scenes: Multi-object Relocalization and Reconstruction in Changing 3D Environments},
+booktitle = {The IEEE Conference on Computer Vision and Pattern Recognition (CVPR)},
+year = {2024}
+}</code></pre>
+</section>
+  </main>
+  <footer class="wrap foot"><span>Do quality research.</span><a href="../#publications">All publications ↑</a></footer>
+</body>
+</html>
