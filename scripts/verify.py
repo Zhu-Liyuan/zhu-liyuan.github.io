@@ -155,7 +155,7 @@ def verify_media(src):
 
 def portfolio(data, home, media):
     profile = data["profile"]
-    check(words(profile["name"]) and words(profile["office"]), "Missing name or office")
+    check(words(profile["name"]), "Missing profile name")
     check(words(profile["avatar"]["alt"]) and profile["avatar"]["width"] > 0 and
           profile["avatar"]["height"] > 0, "Invalid portrait")
     for parts in profile["bio"]:

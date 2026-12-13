@@ -29,7 +29,6 @@ function profile(person) {
   const info = el('div', 'intro',
     heading('h1', person.name, person.legacyAnchor),
     ...person.bio.map(parts => el('p', '', ...rich(parts))),
-    el('p', 'office', person.office),
     links(person.links, 'contacts')
   );
   const photo = el('img', 'portrait');
