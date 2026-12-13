@@ -18,28 +18,28 @@
   --line: #d7d7d0;
   --accent: #873728;
   --serif: Spectral, Georgia, serif;
-  font: 100%/1.56 "DM Sans", system-ui, sans-serif;
+  font: 93.75%/1.56 "DM Sans", system-ui, sans-serif;
   background: var(--paper);
   color: var(--ink);
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
-.wrap { width: min(1080px, calc(100% - 80px)); margin-inline: auto; }
+.wrap { width: min(67.5rem, calc(100% - 5rem)); margin-inline: auto; }
 a { color: var(--accent); text-underline-offset: .18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration: underline; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .skip { position: absolute; top: 0; left: 12px; transform: translateY(-120%); background: white; padding: 8px; z-index: 2; }
 .skip:focus { transform: translateY(0); }
-.topbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 72px; border-bottom: 1px solid var(--line); }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 4.5rem; border-bottom: 1px solid var(--line); }
 .wordmark { font: 400 1.35rem var(--serif); letter-spacing: -.045em; color: var(--ink); text-decoration: none; white-space: nowrap; }
 nav, .contacts, .resources { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 20px; }
 nav a, .foot a { font-size: .88rem; color: var(--muted); text-decoration: none; }
 h1, h2, h3, p, figure { margin: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; text-wrap: pretty; }
-h1 { font-size: clamp(3.6rem, 7vw, 5.6rem); letter-spacing: -.065em; line-height: 1.04; }
+h1 { font-size: clamp(3rem, 5.8vw, 4.8rem); letter-spacing: -.065em; line-height: 1.04; }
 h2 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.055em; line-height: 1.1; }
-.profile { display: grid; grid-template-columns: minmax(0, 1fr) clamp(175px, 21vw, 236px); align-items: center; gap: clamp(36px, 8vw, 110px); padding: clamp(42px, 6vw, 75px) 0; }
-.intro h1 { margin: 0 0 22px -.045em; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) clamp(9.5rem, 17.5vw, 13.25rem); align-items: center; gap: clamp(2rem, 6vw, 6rem); padding: clamp(2.25rem, 5vw, 4.25rem) 0; }
+.intro h1 { margin: 0 0 1.2rem -.045em; }
 .intro p { max-width: 66ch; font-size: 1.07rem; }
 .intro p + p { margin-top: .56rem; }
 .portrait { width: 100%; height: auto; border-radius: 4px; display: block; }
@@ -48,10 +48,10 @@ h2 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.055em; line-height: 
 .research { border-top: 2px solid var(--ink); }
 .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 15px; flex-wrap: wrap; padding: 26px 0 22px; }
 .research-note { color: var(--muted); font-size: .8rem; }
-.paper { border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(185px, 26%) minmax(0, 1fr); gap: clamp(22px, 4vw, 48px); align-items: center; padding: 25px 0; }
+.paper { border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(11.5rem, 26%) minmax(0, 1fr); gap: clamp(1.4rem, 4vw, 3rem); align-items: center; padding: 1.5rem 0; }
 .frame { border: 1px solid var(--line); background: #fff; border-radius: 3px; overflow: hidden; }
 .teaser { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; }
-.venue { font-size: .79rem; font-weight: 600; color: var(--accent); margin-bottom: 5px; }
+.venue { font-size: .8rem; font-weight: 600; color: var(--accent); margin-bottom: 5px; }
 .paper h3 { font-size: clamp(1.32rem, 2vw, 1.65rem); line-height: 1.16; letter-spacing: -.037em; }
 .paper h3 a { color: inherit; text-decoration: none; }
 .paper h3 a:hover { text-decoration: underline; }
@@ -60,7 +60,7 @@ h2 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.055em; line-height: 
 .authors a { color: inherit; text-decoration-color: #bbbab4; }
 .summary { font-size: .96rem; margin-top: 6px; }
 .resources { gap: .25rem 1rem; margin-top: 10px; }
-.record { border-top: 1px solid var(--line); padding: 32px 0; display: grid; grid-template-columns: 28% minmax(0, 1fr); gap: clamp(22px, 4vw, 48px); }
+.record { border-top: 1px solid var(--line); padding: 2rem 0; display: grid; grid-template-columns: 28% minmax(0, 1fr); gap: clamp(1.4rem, 4vw, 3rem); }
 .record h2 { font-size: 2rem; }
 .record ul { margin: 0; padding-left: 1.1em; }
 .record li + li { margin-top: .48rem; }
@@ -69,7 +69,7 @@ h2 { font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -.055em; line-height: 
 .foot span { font: 400 1.12rem var(--serif); color: var(--muted); }
 [id] { scroll-margin-top: 16px; }
 
-.project { max-width: 940px; }
+.project { max-width: 58.75rem; }
 .project-head { padding: clamp(40px, 7vw, 80px) 0 38px; border-bottom: 2px solid var(--ink); }
 .project-head h1 { font-size: clamp(2.4rem, 5.5vw, 4.35rem); max-width: 24ch; line-height: 1.04; letter-spacing: -.055em; }
 .project-head .venue { margin-bottom: 12px; font-size: .94rem; }
@@ -98,20 +98,20 @@ pre { background: #f0efe9; border-left: 2px solid var(--accent); padding: 18px 2
   .wrap { width: calc(100% - 40px); }
   .topbar { flex-wrap: wrap; align-content: center; gap: 4px 18px; padding-block: 12px; }
   nav { gap: 4px 13px; }
-  .profile { gap: 22px; grid-template-columns: 1fr 135px; align-items: start; }
+  .profile { gap: 1.4rem; grid-template-columns: 1fr 7.5rem; align-items: start; }
   .intro p { font-size: 1rem; }
   .record { display: block; }
   .record h2 { margin-bottom: 14px; }
 }
 @media (max-width: 570px) {
   .wrap { width: calc(100% - 36px); }
-  .profile { display: grid; grid-template-columns: minmax(0,1fr) 86px; gap: 14px; align-items: center; padding: 31px 0; }
+  .profile { display: grid; grid-template-columns: minmax(0,1fr) 5rem; gap: .85rem; align-items: center; padding: 1.75rem 0; }
   .intro { display: contents; }
-  .intro h1 { grid-row: 1; grid-column: 1; margin: 0; font-size: clamp(2.85rem, 11vw, 4rem); }
+  .intro h1 { grid-row: 1; grid-column: 1; margin: 0; font-size: clamp(2.5rem, 10vw, 3.4rem); }
   .portrait { grid-row: 1; grid-column: 2; }
   .intro p, .intro .contacts { grid-column: 1/-1; margin: 0; }
   .intro p + p { margin: 0; }
-  .paper { grid-template-columns: 1fr; gap: 13px; padding: 20px 0; }
+  .paper { grid-template-columns: 1fr; gap: .8rem; padding: 1.25rem 0; }
   .section-head { display: grid; gap: 10px; padding: 22px 0 18px; }
   .paper h3 { font-size: 1.4rem; }
   .pair { gap: 12px 8px; }
