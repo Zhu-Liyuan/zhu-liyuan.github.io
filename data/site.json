@@ -335,7 +335,11 @@
       "summary": "Geometry-guided street-view NVS using video diffusion.",
       "teaser": {
         "src": "assets/teasers/streetnvs.webp",
-        "alt": "LiDAR point cloud and reference images used for street-view synthesis"
+        "alt": "A split view of sparse LiDAR conditioning and the StreetNVS rendering of the same elevated street view.",
+        "sources": [
+          "https://streetnvs.github.io/website/assets/novel_view/scene003/bev/cond.mp4#t=2.6",
+          "https://streetnvs.github.io/website/assets/novel_view/scene003/bev/gen.mp4#t=2.6"
+        ]
       }
     },
     {
@@ -382,7 +386,11 @@
       ],
       "teaser": {
         "src": "assets/teasers/famos.webp",
-        "alt": "Articulated object reconstruction from sparse observations"
+        "alt": "Photograph of an open drawer unit beside the FAMOS moving-part prediction.",
+        "sources": [
+          "https://kevinqu7.github.io/famos/static/realworld/3cabinet/photo_1.webp",
+          "https://kevinqu7.github.io/famos/static/realworld/3cabinet/pred.webp"
+        ]
       }
     },
     {
@@ -436,7 +444,10 @@
       "summary": "Towards a foundational 3D registratration model.",
       "teaser": {
         "src": "assets/teasers/register-any-point.webp",
-        "alt": "Point cloud alignment with flow matching"
+        "alt": "Multiple colored point clouds registered into a single indoor scene.",
+        "sources": [
+          "https://register-any-point.github.io/images/RAP_qualitative_reel.mp4#t=16"
+        ]
       }
     },
     {
@@ -481,7 +492,10 @@
       "summary": "An efficient and generalizable 3D fixer using video generation.",
       "teaser": {
         "src": "assets/teasers/gaussfusion.webp",
-        "alt": "Input and optimized 3D scene renders"
+        "alt": "The same storefront before and after GaussFusion refines the 3D reconstruction.",
+        "sources": [
+          "projects/GaussFusion/videos/teaser_video.mp4#t=0.4"
+        ]
       }
     },
     {
@@ -524,7 +538,10 @@
       "summary": "A robust camera pose estimator for dynamic scenes.",
       "teaser": {
         "src": "assets/teasers/wildpose.webp",
-        "alt": "Camera pose estimation in dynamic scenes"
+        "alt": "Estimated and reference camera trajectories in a reconstructed room with people in motion.",
+        "sources": [
+          "https://wildpose.github.io/Teaser.png"
+        ]
       }
     },
     {
@@ -574,7 +591,10 @@
       "summary": "Compositional 3D scene stylization with diffusion models.",
       "teaser": {
         "src": "assets/teasers/restyle3d.webp",
-        "alt": "Stylized 3D reconstruction of an indoor scene"
+        "alt": "Corresponding views of a living room before and after its sofa, walls, and floor are restyled.",
+        "sources": [
+          "https://restyle3d.github.io/images/teaser.jpg"
+        ]
       }
     },
     {
@@ -674,8 +694,11 @@
       "summary": "State-of-the-art loop closure solution for RGB-D SLAM systems.",
       "teaser": {
         "src": "assets/teasers/loopsplat.mp4",
-        "alt": "RGB-D scene reconstruction with loop closure",
-        "poster": "assets/teasers/loopsplat-poster.webp"
+        "alt": "RGB-D mapping sequence showing a reconstructed indoor scene and camera trajectory.",
+        "poster": "assets/teasers/loopsplat-poster.webp",
+        "sources": [
+          "https://loopsplat.github.io/resources/loopsplat_0054_vis.mp4#t=24.55"
+        ]
       }
     },
     {

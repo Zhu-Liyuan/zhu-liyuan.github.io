@@ -17,7 +17,7 @@ GitHub Pages serves this directory directly. Open the site through an HTTP serve
 Use the full-resolution original. For a Google Sites image with a trailing width transform, request the original with `=s0`. Check CSS background images in carousels as well as ordinary images and iframes.
 
 - Keep the portrait at `assets/avatar.jpg` and update its intrinsic dimensions in the data if the image changes.
-- Store static teasers as `assets/teasers/<slug>.webp`, centered on a 16:9 canvas. Pad diagrams to preserve their labels. Give each entry descriptive alt text.
+- Store static teasers as `assets/teasers/<slug>.webp`, centered on a 16:9 canvas. Pad diagrams to preserve their labels. Give each entry descriptive alt text. For a replacement snapshot or video poster, record its original media in the teaser’s optional `sources` array. Include the timestamp for video frames (for example, `#t=3.1`).
 - For animated teasers use `<slug>.mp4` and a matching `<slug>-poster.webp`. Keep the full sequence, a 16:9 frame, no audio, H.264, `yuv420p`, faststart, and a file size below 2,000,000 bytes. The renderer loops visible videos, supports a pause button, and respects reduced-motion preferences.
 - Use this FFmpeg command as a starting point. Adjust quality or dimensions to meet the limit, and choose a representative still for the poster.
 

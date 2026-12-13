@@ -102,7 +102,12 @@ def collect_refs(node):
             yield from collect_refs(element)
     if isinstance(node, dict):
         for key, value in node.items():
-            if key in ("href", "src", "poster", "localProject"):
+            if key == "sources":
+                if isinstance(value, list) and value:
+                    yield from value
+                else:
+                    errors.append("Expected a nonempty media sources list")
+            elif key in ("href", "src", "poster", "localProject"):
                 yield value
             else:
                 yield from collect_refs(value)
