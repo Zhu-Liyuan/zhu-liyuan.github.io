@@ -217,44 +217,46 @@
       "authors": [
         {
           "name": "Joonghyuk Shin",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Shin,+J"
+          "href": "https://joonghyuk.com/"
         },
         {
           "name": "Alex Trevithick",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Trevithick,+A"
+          "href": "https://alextrevithick.com/"
         },
         {
           "name": "Katarína Tóthová",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=T%C3%B3thov%C3%A1,+K"
+          "href": "https://www.linkedin.com/in/katarina-tothova/"
         },
         {
-          "name": "Liyuan Zhu",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Zhu,+L"
+          "name": "Liyuan Zhu"
         },
         {
           "name": "Shengyu Huang",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Huang,+S"
+          "href": "https://shengyuh.github.io/"
         },
         {
           "name": "Jaesik Park",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Park,+J"
+          "href": "https://jaesik.info/"
         },
         {
           "name": "Shalini De Mello",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=De+Mello,+S"
+          "href": "https://research.nvidia.com/person/shalini-de-mello"
         },
         {
           "name": "Laura Leal-Taixé",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Leal-Taix%C3%A9,+L"
+          "href": "https://lealtaixe.github.io/"
         },
         {
           "name": "Riccardo de Lutio",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=de+Lutio,+R"
+          "href": "https://riccardodelutio.github.io/"
         },
         {
           "name": "Haithem Turki",
-          "href": "https://arxiv.org/search/cs?searchtype=author&query=Turki,+H"
+          "href": "https://haithemturki.com/"
         }
+      ],
+      "venue": [
+        "In arXiv, 2026"
       ],
       "links": [
         {
@@ -282,7 +284,8 @@
           "href": "https://zhengfeikuang.com/"
         },
         {
-          "name": "Adam Sun"
+          "name": "Adam Sun",
+          "href": "https://adamsunn.github.io/"
         },
         {
           "name": "Liyuan Zhu"
@@ -345,28 +348,35 @@
       "title": "FAMOS: Feed-Forward 3D Articulation Modeling from Sparse Observations",
       "authors": [
         {
-          "name": "Kevin Qu"
+          "name": "Kevin Qu",
+          "href": "https://kevinqu7.github.io/"
         },
         {
-          "name": "Tao Sun"
+          "name": "Tao Sun",
+          "href": "https://taosun.io/"
         },
         {
-          "name": "Massimiliano Viola"
+          "name": "Massimiliano Viola",
+          "href": "https://www.linkedin.com/in/massimiliano-viola/"
         },
         {
           "name": "Liyuan Zhu"
         },
         {
-          "name": "Zhizhuo Zhou"
+          "name": "Zhizhuo Zhou",
+          "href": "https://www.zhiz.dev/"
         },
         {
-          "name": "Sayan Deb Sarkar"
+          "name": "Sayan Deb Sarkar",
+          "href": "https://sayands.github.io/"
         },
         {
-          "name": "Konrad Schindler"
+          "name": "Konrad Schindler",
+          "href": "https://prs.igp.ethz.ch/group/people/person-detail.schindler.html"
         },
         {
-          "name": "Iro Armeni"
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
         }
       ],
       "venue": [
@@ -411,7 +421,8 @@
           "href": "https://www.ipb.uni-bonn.de/people/lucas-nunes/index.html"
         },
         {
-          "name": "Iro Armeni"
+          "name": "Iro Armeni",
+          "href": "https://ir0.github.io/"
         },
         {
           "name": "Jens Behley",
@@ -457,13 +468,16 @@
           "name": "Liyuan Zhu"
         },
         {
-          "name": "Manjunath Narayana"
+          "name": "Manjunath Narayana",
+          "href": "https://www.linkedin.com/in/manjunath-narayana-a790b75/"
         },
         {
-          "name": "Michal Stary"
+          "name": "Michal Stary",
+          "href": "https://michal-stary.github.io/"
         },
         {
-          "name": "Will Hutchcroft"
+          "name": "Will Hutchcroft",
+          "href": "https://www.linkedin.com/in/willhutchcroft/"
         },
         {
           "name": "Gordon Wezstein",
@@ -564,7 +578,8 @@
           "href": "https://stanford.edu/~gordonwz/"
         },
         {
-          "name": "Naji Khosravan"
+          "name": "Naji Khosravan",
+          "href": "https://www.najikhosravan.com/"
         },
         {
           "name": "Iro Armeni",
@@ -659,7 +674,7 @@
         },
         {
           "name": "Erik Sandström",
-          "href": "https://scholar.google.com/citations?user=phiETm4AAAAJ&hl=en/"
+          "href": "https://eriksandstroem.github.io/"
         },
         {
           "name": "Shengyu Huang",
@@ -667,7 +682,7 @@
         },
         {
           "name": "Konrad Schindler",
-          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+          "href": "https://prs.igp.ethz.ch/group/people/person-detail.schindler.html"
         },
         {
           "name": "Iro Armeni",
@@ -714,7 +729,7 @@
         },
         {
           "name": "Konrad Schindler",
-          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+          "href": "https://prs.igp.ethz.ch/group/people/person-detail.schindler.html"
         },
         {
           "name": "Iro Armeni",
@@ -754,7 +769,7 @@
         },
         {
           "name": "Yuru Jia",
-          "href": "https://github.com/yurujaja"
+          "href": "https://yurujaja.github.io/"
         },
         {
           "name": "Shengyu Huang",
@@ -770,7 +785,7 @@
         },
         {
           "name": "Konrad Schindler",
-          "href": "https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en"
+          "href": "https://prs.igp.ethz.ch/group/people/person-detail.schindler.html"
         },
         {
           "name": "Jordan Aaron",
